@@ -1,13 +1,11 @@
-### 👋 Welcome to my GitHub!
+### 👋 Welcome to My Personal Space — No Firewall 🧱 or Honeypot 🍯 Set Up Here!!
 
 I'm a **Senior Cybersecurity Expert** with 8+ years of experience in 🕵️‍♂️ **Red Teaming**, 🛡️ **Blue Teaming**, 🎯 **Threat Hunting**, ☁️ **Cloud Security**, and 🤖 **AI-driven defense strategies**.
-
 I'm passionate about building secure systems, exploring cutting-edge technologies, and sharing tools, writeups, and research that contribute to a safer digital world.
 
 ---
 
 ### 🔍 Current Areas of Focus
-
 - **Offensive & Defensive Security** (Red/Blue Teaming)
 - **Threat Intelligence & Security Automation**
 - **AI/ML Applications in Cyber Defense**
@@ -17,7 +15,6 @@ I'm passionate about building secure systems, exploring cutting-edge technologie
 ---
 
 ### 📘 Recent Certifications
-
 - 🧠 [Generative AI Fundamentals (Academy Accreditation)](#)
 - 🧱 [Databricks Fundamentals](#)
 - 🤖 [AI Agent Fundamentals](#)
@@ -28,7 +25,6 @@ I'm passionate about building secure systems, exploring cutting-edge technologie
 ---
 
 ### 🚀 What I'm Working On
-
 - 🔐 Open-source security tools & automation scripts
 - 📂 Real-world project samples & case studies
 - 🎯 CTF writeups and bug bounty findings
@@ -37,9 +33,7 @@ I'm passionate about building secure systems, exploring cutting-edge technologie
 ---
 
 ### 🔗 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/your-linkedin-url)
-[![X](https://img.shields.io/badge/X-Follow-black?style=flat&logo=x)](https://x.com/your-x-handle)
+[![X](https://img.shields.io/badge/X-Follow-black?style=flat&logo=x)](https://x.com/hercul_james)
 
 > *Let's collaborate and secure the digital world together!*
 
