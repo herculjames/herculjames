@@ -14,11 +14,16 @@ I'm passionate about building secure systems, exploring cutting-edge technologie
 
 ---
 
+### 🌱 Currently
+- 📚 Studying for **AWS Certified Security – Specialty (SCS-C03)**
+
+---
+
 ### 📘 Recent Certifications
-- 🧠 [Generative AI Fundamentals (Academy Accreditation)](#)
-- 🧱 [Databricks Fundamentals](#)
-- 🤖 [AI Agent Fundamentals](#)
-- ☁️ [AWS Databricks Platform Architect – Knowledge Badge](#)
+- 🧠 Generative AI Fundamentals (Academy Accreditation)
+- 🧱 Databricks Fundamentals
+- 🤖 AI Agent Fundamentals
+- ☁️ AWS Databricks Platform Architect – Knowledge Badge
 
 *More to come as I continue bridging the gap between security and intelligent systems.*
 
@@ -33,7 +38,7 @@ I'm passionate about building secure systems, exploring cutting-edge technologie
 ---
 
 ### 🔗 Connect with Me
-[![X](https://img.shields.io/badge/X-Follow-black?style=flat&logo=x)](https://x.com/hercul_james)
+[![X](https://img.shields.io/badge/X-Follow-black?style=flat&logo=x)](https://x.com/Hercul_James) **[@Hercul_James](https://x.com/Hercul_James)**
 
 > *Let's collaborate and secure the digital world together!*
 
